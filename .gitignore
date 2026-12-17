@@ -1,0 +1,15 @@
+.DS_Store
+local.properties
+google-services.json
+.idea/
+.gradle/
+.kotlin/
+build/
+*.jks
+*.keystore
+*.pem
+*.p12
+.env
+.env.*
+service-account*.json
+*-firebase-adminsdk-*.json
